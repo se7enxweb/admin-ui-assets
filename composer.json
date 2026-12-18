@@ -4,7 +4,7 @@
     "license": "(GPL-2.0-only or proprietary)",
     "replace": {
         "ezsystems/ezplatform-admin-ui-assets": "*",
-        "ibexa/admin-ui-assets": "*"
+        "ibexa/admin-ui-assets": "^6.0"
     },
     "require": {
         "php": ">=8.4",
