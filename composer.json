@@ -1,16 +1,17 @@
 {
-    "name": "ibexa/admin-ui-assets",
+    "name": "se7enxweb/admin-ui-assets",
     "description": "External assets dependencies for Ibexa AdminUI",
     "license": "(GPL-2.0-only or proprietary)",
     "replace": {
-        "ezsystems/ezplatform-admin-ui-assets": "*"
+        "ezsystems/ezplatform-admin-ui-assets": "*",
+        "ibexa/admin-ui-assets": "self.version"
     },
     "require": {
-        "php": ">=8.3",
-        "symfony/http-kernel": "^7.2"
+        "php": ">=8.3 <8.8",
+        "se7enxweb/synergy": "~7.4.28"
     },
     "require-dev": {
-        "ibexa/code-style": "~2.3.1"
+        "se7enxweb/code-style": "^2.3.1.1"
     },
     "autoload": {
         "psr-4": {

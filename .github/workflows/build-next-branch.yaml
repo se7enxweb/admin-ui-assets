@@ -12,6 +12,7 @@ concurrency:
 
 jobs:
   sync:
+    if: github.repository_owner == 'ibexa'
     runs-on: "ubuntu-26.04"
     steps:
       - name: Generate GitHub App token
