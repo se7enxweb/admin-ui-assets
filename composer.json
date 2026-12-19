@@ -11,6 +11,7 @@
         "se7enxweb/synergy": "~7.4.28"
     },
     "require-dev": {
+        "monolog/monolog": "^3.0",
         "se7enxweb/code-style": "^2.3.1.1"
     },
     "autoload": {
