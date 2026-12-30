@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/admin-ui-assets",
     "description": "External assets dependencies for Ibexa AdminUI",
-    "license": "(GPL-2.0-only or proprietary)",
+    "license": "GPL-2.0-or-later",
     "replace": {
         "ezsystems/ezplatform-admin-ui-assets": "*",
         "ibexa/admin-ui-assets": "^6.0"
