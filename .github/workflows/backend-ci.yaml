@@ -1,9 +1,14 @@
 name: Backend CI
 
+# Before every release: start this workflow by hand on the branch while the release commit is its newest commit,
+# and publish only when that run is green.
 on:
     push:
         branches:
-            - '[0-9]+.[0-9]+'
+            - main
+            - master
+            - ibexa6
+            - '[0-9]+.*'
     pull_request: ~
     workflow_dispatch: ~
 
@@ -31,3 +36,18 @@ jobs:
                 run: |
                     set -euo pipefail
                     composer run-script check-cs -- --format=checkstyle | cs2pr
+
+    assets:
+        name: Named files
+        runs-on: "ubuntu-26.04"
+        timeout-minutes: 10
+        steps:
+            -   uses: actions/checkout@v7
+
+            -   uses: shivammathur/setup-php@v2
+                with:
+                    php-version: '8.5'
+                    coverage: none
+
+            -   name: Check that the files named by this package are in it
+                run: php tests/check-assets.php
